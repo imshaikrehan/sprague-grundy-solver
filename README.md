@@ -21,7 +21,7 @@ For a deeper dive, see our [Mathematical Foundations](./docs/foundations.md) doc
 - **Game Composition**: Directly execute the Sprague-Grundy theorem by summing multiple independent games.
 - **Example Games**: Built-in support for Nim, Subtraction games, and the beautiful Wythoff's Game.
 - **Misère Play**: Includes specialized analysis for Misère Nim (where the last player to move loses).
-- **Beautiful Analysis Reports**: Clear, structured output showing the "why" behind every winning strategy.
+- **Analysis Reports**: Clear, structured output showing the "why" behind every winning strategy.
 
 ## Quickstart
 
